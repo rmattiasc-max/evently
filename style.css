@@ -180,6 +180,22 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     color: var(--gray-600);
 }
 
+.fw-400 {
+    font-weight: 400;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+.gap-l {
+    gap: var(--spacing-l);
+}
+
+.gap-xl {
+    gap: var(--spacing-xl)
+}
+
 /* Shared features */
 .display-flex {
     display: flex;
@@ -208,12 +224,21 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 
 /* Header & Navbar */
-.navlist {
-    gap: var(--spacing-xl);
+.navbar,
+.search-container {
+    @media (max-width: 1024px) {
+        display: none;
+    }
 }
 
-.search-container {
-    gap: var(--spacing-l);
+.hamburger-menu-container {
+    @media (min-width: 1024px) {
+        display: none;
+    }
+}
+
+.hamburger-menu {
+    color: var(--purple-800);
 }
 
 .navlist-item {
