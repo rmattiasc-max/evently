@@ -1,6 +1,3 @@
-<!-- Portions of this file are adapted from Lexicon-Utbildning-Front-end-2026-2027/vecka-5 (https://github.com/Lexicon-Utbildning-Front-end-2026-2027/vecka-5/tree/main).
-Copyright © Lexicon. All rights reserved.
-Used with permission for Frontend 2026/2027 coursework. -->
 <!DOCTYPE html>
 <html lang="sv">
 
@@ -17,7 +14,7 @@ Used with permission for Frontend 2026/2027 coursework. -->
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="content-grid">
     <!-- SVGs -->
 
     <!-- logo icon -->
@@ -98,16 +95,31 @@ Used with permission for Frontend 2026/2027 coursework. -->
     </svg>
 
     <!-- Header -->
-    <header class="header">
-        Evently
-
-        Hem
-        Evenemang
-        Kategorier
-        Om oss
-        Kontakt
-
-        Skapa konto
+    <header class="header display-flex">
+        <div class="display-flex">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true">
+        <path
+            d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
+    </svg> <span class="fs-large">Evently</span>
+        </div>
+        <nav>
+            <ul class="navlist display-flex clr-gray-600">
+                <li class="navlist-item"><a href="#" aria-current="page">Hem</a></li>
+                <li class="navlist-item"><a href="#">Evenemang</a></li>
+                <li class="navlist-item"><a href="#">Kategorier</a></li>
+                <li class="navlist-item"><a href="#">Om oss</a></li>
+                <li class="navlist-item"><a href="#">Kontakt</a></li>
+            </ul>
+        </nav>
+        <div class="search-container display-flex">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+        <a href="#" class="button">Skapa konto</a>
+        </div>
     </header>
 
 
@@ -182,7 +194,8 @@ Used with permission for Frontend 2026/2027 coursework. -->
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="full-width content-grid">
+        <p>
         Evently
         Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
         vardag.
@@ -205,6 +218,7 @@ Used with permission for Frontend 2026/2027 coursework. -->
         031-123 45 67
         Stora Badhusgatan 18
         411 21 Göteborg
+        </p>
     </footer>
 
 </body>

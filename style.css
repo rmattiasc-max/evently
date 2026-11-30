@@ -1,6 +1,3 @@
-/* Portions of this file are adapted from Lexicon-Utbildning-Front-end-2026-2027/vecka-5 (https://github.com/Lexicon-Utbildning-Front-end-2026-2027/vecka-5/tree/main).
-Copyright © Lexicon. All rights reserved.
-Used with permission for Frontend 2026/2027 coursework. */
 :root {
     /* Fonts */
     --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
@@ -38,8 +35,15 @@ Used with permission for Frontend 2026/2027 coursework. */
 
     /* Spacing */
     --spacing: 0.25rem;
-}
+    --spacing-s: calc(var(--spacing) * 2);
+    --spacing-m: calc(var(--spacing) * 3);
+    --spacing-l: calc(var(--spacing) * 4);
+    --spacing-xl: calc(var(--spacing) * 6);
 
+    /* Font sizes */
+    --fs: 0.5rem;
+    --fs-large: calc(var(--fs) * 3);
+}
 
 
 /* ==========================================
@@ -126,7 +130,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
 .content-grid {
     --padding-inline: calc(var(--spacing) * 6);
-    --content-max-width: 75rem;
+    --content-max-width: 50rem;
     --breakout-max-width: 85rem;
 
     --breakout-size: calc((var(--breakout-max-width) - var(--content-max-width)) / 2);
@@ -139,6 +143,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 .content-grid> :not(.breakout, .full-width),
 .full-width> :not(.breakout, .full-width) {
     grid-column: content;
+    padding-block: var(--spacing-m);
 }
 
 .content-grid>.breakout {
@@ -164,4 +169,63 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* Utility classes */
+.fs-large {
+    font-size: var(--fs-large);
+}
+
+.clr-gray-600 {
+    color: var(--gray-600);
+}
+
+/* Shared features */
+.display-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.button {
+    display: block;
+    background-color: var(--purple-600);
+    color: var(--purple-100);
+    font-weight: 300;
+    border-radius: 4px;
+    padding-inline: var(--spacing-l);
+    padding-block: var(--spacing-s);
+    width: fit-content;
+}
+
+.button {
+    transition: background-color 160ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: var(--purple-800);
+}
+
+/* Header & Navbar */
+.navlist {
+    gap: var(--spacing-xl);
+}
+
+.search-container {
+    gap: var(--spacing-l);
+}
+
+.navlist-item {
+    transition: color 160ms ease;
+}
+
+.navlist-item:hover,
+.navlist-item:focus-visible {
+    color: var(--purple-800);
+}
+
+.search-icon,
+[aria-current="page"] {
+    color: var(--purple-800);
 }
