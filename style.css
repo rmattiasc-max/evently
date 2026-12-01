@@ -134,7 +134,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
 .content-grid {
     --padding-inline: calc(var(--spacing) * 6);
-    --content-max-width: 50rem;
+    --content-max-width: 60rem;
     --breakout-max-width: 85rem;
 
     --breakout-size: calc((var(--breakout-max-width) - var(--content-max-width)) / 2);
@@ -188,6 +188,10 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     color: var(--purple-800);
 }
 
+.bg-purple-100 {
+    background-color: var(--purple-100);
+}
+
 .fw-600 {
     font-weight: 600;
 }
@@ -201,7 +205,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 
 .margin-bottom-l {
-    margin-bottom: var(--spacing-l);
+    margin-block-end: var(--spacing-l);
+}
+
+.margin-block-xl {
+    margin-block: var(--spacing-xl);
 }
 
 .flex-wrap {
@@ -227,7 +235,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     border-radius: 4px;
     padding-inline: var(--spacing-l);
     padding-block: var(--spacing-s);
-    width: fit-content;
+    /* width: fit-content; */
+    font-size: var(--fs-medium);
 }
 
 .button[data-type="inverted"] {
@@ -240,10 +249,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     padding-block: var(--spacing-s);
     width: fit-content;
     outline: 1px solid var(--purple-800);
+    font-size: var(--fs-medium);
 }
 
 .button[data-type="primary"] {
     transition: background-color 160ms ease;
+    border: none;
 }
 
 .button[data-type="primary"]:hover,
@@ -339,4 +350,44 @@ h1 {
     @media (min-width: 1024px) {
         font-size: var(--fs-small);
     }
+}
+
+/* Event finder */
+form {
+    display: grid;
+    gap: var(--spacing-l);
+    margin-block: var(--spacing-l);
+    grid-template-columns: 1fr;
+    grid-template-areas: "four" "five" "six" "seven";
+    @media (min-width: 768px) {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-areas: 
+        "four four five five"
+        "six six six seven";
+    }
+    @media (min-width: 1024px) {
+        grid-template-columns: 7fr 7fr 7fr 4fr;
+        grid-template-areas: "four five six seven";
+    }
+}
+
+label {
+  font-size: var(--fs-small);
+  font-weight: 500;
+}
+
+input:not(.visually-hidden),
+select {
+  font-size: var(--fs-medium);
+  width: 100%;
+  padding: var(--spacing-s);
+  margin-block-start: var(--spacing-s);
+  border: 1px solid var(--gray-300);
+  border-radius: 4px;
+}
+
+button {
+    align-self: end;
+    cursor: pointer;
+    border: 1px solid transparent;
 }

@@ -1,177 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Evently - Hitta lokala evenemang du kommer älska</title>
     <!-- Google Fonts Preconnect and Links for Variable Fonts: Inter and Poppins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body class="content-grid">
-    
+  <body>
     <!-- Header -->
-    <header class="display-flex space-between">
-        <div class="display-flex">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true">
-        <path
-            d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
-    </svg> <span class="fs-large fw-600">Evently</span>
-        </div>
-        <nav class="navbar" aria-label="Huvudmeny">
-            <ul class="display-flex clr-gray-600 gap-xl">
-                <li class="navlist-item"><a href="#" aria-current="page">Hem</a></li>
-                <li class="navlist-item"><a href="#">Evenemang</a></li>
-                <li class="navlist-item"><a href="#">Kategorier</a></li>
-                <li class="navlist-item"><a href="#">Om oss</a></li>
-                <li class="navlist-item"><a href="#">Kontakt</a></li>
-            </ul>
-        </nav>
-        <div class="search-container display-flex gap-l">
-            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-    </svg>
+    <header class="display-flex space-between content-grid">
+      <div class="display-flex">
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z"
+          />
+        </svg>
+        <span class="fs-large fw-600">Evently</span>
+      </div>
+      <nav class="navbar" aria-label="Huvudmeny">
+        <ul class="display-flex clr-gray-600 gap-xl">
+          <li class="navlist-item"><a href="#" aria-current="page">Hem</a></li>
+          <li class="navlist-item"><a href="#">Evenemang</a></li>
+          <li class="navlist-item"><a href="#">Kategorier</a></li>
+          <li class="navlist-item"><a href="#">Om oss</a></li>
+          <li class="navlist-item"><a href="#">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="search-container display-flex gap-l">
+        <svg
+          class="search-icon"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
         <a href="#" class="button" data-type="primary">Skapa konto</a>
-        </div>
-        <div class="hamburger-menu-container display-flex gap-xl">
-            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-    </svg>
-        <svg class="clr-purple-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <line x1="4" y1="12" x2="20" y2="12"></line>
-        <line x1="4" y1="6" x2="20" y2="6"></line>
-        <line x1="4" y1="18" x2="20" y2="18"></line>
-    </svg>
-        </div>
+      </div>
+      <div class="hamburger-menu-container display-flex gap-xl">
+        <svg
+          class="search-icon"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <svg
+          class="clr-purple-800"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </div>
     </header>
 
-
     <!-- Main content -->
-    <main>
-        <article class="hero-container">
-            <section>
-                <span class="pill margin-bottom-l" data-type="theme-purple">UPPTÄCK. UPPLEV. MINNS.</span>
-                <h1 class="margin-bottom-l">Hitta lokala evenemang du kommer älska</h1>
-                <p class="hero-paragraph margin-bottom-l clr-gray-600">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
-                <div class="display-flex gap-l flex-wrap margin-bottom-l">
-                    <a href="#" class="button" data-type="primary">Utforska evenemang</a>
-                    <a href="#" class="button" data-type="inverted">Se helgens tips</a>
-                </div>
-            </section>
-            <section class="hero-images-container margin-bottom-l">
-                <img src="https://picsum.photos/seed/1/300" alt="A detailed image description" style="grid-area:one;">
-                <img src="https://picsum.photos/seed/2/300" alt="Another detailed image description" style="grid-area:two;">
-                <img src="https://picsum.photos/seed/3/300" alt="Yet another detailed image description" style="grid-area:three;">
-            </section>
-        </article>
-        Upptäck. Upplev. Minns.
+    <main class="content-grid">
+      <article class="hero-container">
+        <section>
+          <span class="pill margin-bottom-l" data-type="theme-purple"
+            >UPPTÄCK. UPPLEV. MINNS.</span
+          >
+          <h1 class="margin-bottom-l">
+            Hitta lokala evenemang du kommer älska
+          </h1>
+          <p class="hero-paragraph margin-bottom-l clr-gray-600">
+            Från konserter och marknader till workshops och familjeaktiviteter.
+            Upptäck vad som händer nära dig.
+          </p>
+          <div class="display-flex gap-l flex-wrap margin-bottom-l">
+            <a href="#" class="button" data-type="primary"
+              >Utforska evenemang</a
+            >
+            <a href="#" class="button" data-type="inverted">Se helgens tips</a>
+          </div>
+        </section>
+        <section class="hero-images-container margin-bottom-l">
+          <img
+            src="https://picsum.photos/seed/1/300"
+            alt="A detailed image description"
+            style="grid-area: one"
+          />
+          <img
+            src="https://picsum.photos/seed/2/300"
+            alt="Another detailed image description"
+            style="grid-area: two"
+          />
+          <img
+            src="https://picsum.photos/seed/3/300"
+            alt="Yet another detailed image description"
+            style="grid-area: three"
+          />
+        </section>
+      </article>
 
-        Hitta lokala evenemang du kommer älska
-
-        Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.
-
-        Utforska evenemang
-        Se helgens tips
-
-        Hitta rätt evenemang
-
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
-
-        Populära evenemang
-        Se alla evenemang
-
-        Indie Night med Nova Sun
-        Konsert
-        24 maj
-        Pustervik, Göteborg
-
-        Vårmarknad i Slottsskogen
-        Marknad
-        25 maj
-        Slottsskogen, Göteborg
-
-        Keramikkurs för nybörjare
-        Workshop
-        27 maj
-        Studio Lera, Göteborg
-
-        Barnteater: Den lilla sjöjungfrun
-        Familj
-        31 maj
-        Folkteatern, Göteborg
-
-        Morgonlöpning & frukost
-        Sport
-        1 juni
-        Slottsskogen, Göteborg
-
-
-        Jazzkväll på Vasateatern
-        Konsert
-        3 juni
-        Vasateatern, Göteborg
-
-
-        Gratis & prisvärt
-        Hitta massor av evenemang som är gratis eller snälla mot plånboken.
-
-
-        För alla åldrar
-        Aktiviteter för både stora och små - hitta något som passar hela familjen.
-
-        Nära dig
-        Upptäck evenemang i ditt område och stöd lokala arrangörer.
+      <section class="full-width bg-purple-100">
+        <form action="" method="get">
+          <div style="grid-area: four">
+            <label for="searchterm">Sökord</label>
+            <input
+              type="text"
+              id="searchterm"
+              name="searchterm"
+              placeholder="Sök på t.ex. konsert, yoga..."
+            />
+          </div>
+          <div style="grid-area: five">
+            <label for="category">Kategori</label>
+            <select id="category" name="category">
+              <option value="">Alla kategorier</option>
+              <option value="concert">Konsert</option>
+              <option value="market">Marknad</option>
+              <option value="workshop">Workshop</option>
+              <option value="family">Family</option>
+              <option value="sport">Sport</option>
+            </select>
+          </div>
+          <div style="grid-area: six">
+            <label for="date">Datum</label>
+            <input type="date" id="date" name="date" />
+          </div>
+          <input
+            type="text"
+            name="submit"
+            aria-labelledby="submit-button"
+            class="visually-hidden"
+          />
+          <button
+            type="submit"
+            id="submit-button"
+            style="grid-area: seven"
+            class="button"
+            data-type="primary"
+          >
+            Sök evenemang
+          </button>
+        </form>
+      </section>
+      Upptäck. Upplev. Minns. Hitta lokala evenemang du kommer älska Från
+      konserter och marknader till workshops och familjeaktiviteter. Upptäck vad
+      som händer nära dig. Utforska evenemang Se helgens tips Hitta rätt
+      evenemang Sökord Kategori Alla kategorier Konsert Marknad Workshop Familj
+      Sport / Hälsa Datum Sök evenemang Populära evenemang Se alla evenemang
+      Indie Night med Nova Sun Konsert 24 maj Pustervik, Göteborg Vårmarknad i
+      Slottsskogen Marknad 25 maj Slottsskogen, Göteborg Keramikkurs för
+      nybörjare Workshop 27 maj Studio Lera, Göteborg Barnteater: Den lilla
+      sjöjungfrun Familj 31 maj Folkteatern, Göteborg Morgonlöpning & frukost
+      Sport 1 juni Slottsskogen, Göteborg Jazzkväll på Vasateatern Konsert 3
+      juni Vasateatern, Göteborg Gratis & prisvärt Hitta massor av evenemang som
+      är gratis eller snälla mot plånboken. För alla åldrar Aktiviteter för både
+      stora och små - hitta något som passar hela familjen. Nära dig Upptäck
+      evenemang i ditt område och stöd lokala arrangörer.
     </main>
 
     <!-- Footer -->
     <footer class="full-width content-grid">
-        <p>
-        Evently
-        Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
-        vardag.
-
-
-        Utforska
-        Alla evenemang
-        Kategorier
-        Helgens tips
-        Populära
-
-        Om Evently
-        Om oss
-        För arrangörer
-        Vanliga frågor
-        Nyheter
-
-        Kontakt
-        info@evently.se
-        031-123 45 67
-        Stora Badhusgatan 18
-        411 21 Göteborg
-        </p>
+      <p>
+        Evently Evently samlar lokala evenemang så att du enkelt kan upptäcka,
+        planera och dela upplevelser som berikar din vardag. Utforska Alla
+        evenemang Kategorier Helgens tips Populära Om Evently Om oss För
+        arrangörer Vanliga frågor Nyheter Kontakt info@evently.se 031-123 45 67
+        Stora Badhusgatan 18 411 21 Göteborg
+      </p>
     </footer>
-
-</body>
-
+  </body>
 </html>
