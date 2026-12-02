@@ -430,6 +430,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     gap: var(--spacing-s);
     grid-template-columns: 3fr 2fr;
     grid-template-areas: "one two" "one three";
+    margin-block-end: var(--spacing-l);
+
+    @media(max-width: 1023px) {
+        max-width: calc((100% - var(--spacing-s)) * 0.7);
+        justify-self: center;
+    }
 }
 
 .hero-images img {
