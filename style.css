@@ -600,12 +600,16 @@ button {
 .footer-wrapper {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--spacing-xl);
     margin-block: calc(var(--spacing) * 12);
+    gap: calc(var(--spacing) * 12);
+    
+    @media (min-width: 1024px) {
+        gap: calc(var(--spacing) * 24);
+    }
 }
 
 .company-introduction-section {
-    padding-inline-end: calc(var(--spacing) * 24);
+    padding-inline-end: calc(var(--spacing) * 6);
     width: calc(var(--spacing) * 80);
 }
 
@@ -630,25 +634,14 @@ button {
     place-items: center;
 }
 
-.explore-menu-container {
-    width: calc(var(--spacing) * 36);
-}
-
-.about-menu-container {
-    width: calc(var(--spacing) * 36);
-}
-
-.contact-container {
-    width: calc(var(--spacing) * 28);
-}
-
 .footer-menu-header {
-    font-size: var(--fs-medium);
+    font-size: calc(var(--fs) * 2);
     margin-block-end: var(--spacing-m);
     color: var(--gray-50);
 
     @media (min-width: 768px) {
-        
+        font-size: var(--fs-medium);
+        gap: var(--spacing-m);
     }
     @media (min-width: 1024px) {
         font-size: var(--fs-small);
@@ -670,5 +663,16 @@ button {
     @media (min-width: 1024px) {
         font-size: var(--fs-fineprint);
         gap: var(--spacing-s);
+    }
+}
+
+.contact-container {
+    width: calc(var(--spacing)* 40);
+    
+    @media(min-width: 768px) {
+        width: calc(var(--spacing)* 36);
+    }
+    @media(min-width: 1024px) {
+        width: calc(var(--spacing)* 30);
     }
 }
