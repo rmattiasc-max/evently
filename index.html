@@ -16,8 +16,9 @@
 
   <body>
     <!-- Header -->
-    <header class="display-flex space-between content-grid">
-      <div class="display-flex">
+    <header class="content-grid">
+      <div class="display-flex space-between">
+        <div class="display-flex">
         <svg
           width="32"
           height="32"
@@ -92,11 +93,12 @@
           <line x1="4" y1="18" x2="20" y2="18"></line>
         </svg>
       </div>
+      </div>
     </header>
 
     <!-- Main content -->
     <main class="content-grid">
-      <article class="hero-container">
+      <article class="hero">
         <section>
           <span class="pill margin-bottom-l" data-type="theme-purple"
             >UPPTÄCK. UPPLEV. MINNS.</span
@@ -112,29 +114,30 @@
             <a href="#" class="button" data-type="primary"
               >Utforska evenemang</a
             >
-            <a href="#" class="button" data-type="inverted">Se helgens tips</a>
+            <a href="#" class="button" data-type="secondary">Se helgens tips</a>
           </div>
         </section>
-        <section class="hero-images-container margin-bottom-l">
+        <section class="hero-images margin-bottom-l">
           <img
             src="https://picsum.photos/seed/1/300"
-            alt="A detailed image description"
+            alt="En bildbeskrivning"
             style="grid-area: one"
           />
           <img
             src="https://picsum.photos/seed/2/300"
-            alt="Another detailed image description"
+            alt="En till bildbeskrivning"
             style="grid-area: two"
           />
           <img
             src="https://picsum.photos/seed/3/300"
-            alt="Yet another detailed image description"
+            alt="Ännu en bildbeskrivning"
             style="grid-area: three"
           />
         </section>
       </article>
 
       <section class="full-width bg-purple-100">
+        <h2 class="fs-large fw-600 margin-block-l">Hitta rätt evenemang</h2>
         <form action="" method="get">
           <div style="grid-area: four">
             <label for="searchterm">Sökord</label>
@@ -177,7 +180,166 @@
           </button>
         </form>
       </section>
-      Upptäck. Upplev. Minns. Hitta lokala evenemang du kommer älska Från
+      <div class="display-flex">
+        <h2 class="fs-xlarge fw-600 margin-block-l">Populära evenemang</h2>
+        <a href="#" class="margin-left-auto fs-small">Se alla evenemang <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="1 1 18 18"
+          height="9px"
+          width="9px"
+          fill="#3c00aa"
+        >
+          <path
+            d="M14.5,13.5l-1.06-1.06l1.69-1.69H3V9.25H15.13L13.44,7.56L14.5,6.5L18,10l-3.5,3.5Z"
+          />
+        </svg></a>
+      </div>
+      <section class="gallery margin-bottom-l">
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/4/400/200"
+            alt="Galleribild ett"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-purple">KONSERT</span>
+            <span class="fs-fineprint clr-gray-400">24 maj</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Indie Night med Nova Sun</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Pustervik, Göteborg</p>
+        </article>
+        </a>
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/5/400/200"
+            alt="Galleribild två"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-green">MARKNAD</span>
+            <span class="fs-fineprint clr-gray-400">25 maj</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Vårmarknad i Slottsskogen</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Slottsskogen, Göteborg</p>
+        </article>
+        </a>
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/6/400/200"
+            alt="Galleribild tre"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-purple">WORKSHOP</span>
+            <span class="fs-fineprint clr-gray-400">27 maj</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Keramikkurs för nybörjare</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Studio Lera, Göteborg</p>
+        </article>
+        </a>
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/7/400/200"
+            alt="Galleribild fyra"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-pink">FAMILJ</span>
+            <span class="fs-fineprint clr-gray-400">31 maj</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Göteborg Barnteater: Den lilla sjöjungfrun</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Folkteatern, Göteborg</p>
+        </article>
+        </a>
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/8/400/200"
+            alt="Galleribild fem"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-blue">SPORT</span>
+            <span class="fs-fineprint clr-gray-400">1 juni</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Morgonlöpning & frukost</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Slottsskogen, Göteborg</p>
+        </article>
+        </a>
+        <a href="#">
+          <article class="gallery-card">
+          <img
+            src="https://picsum.photos/seed/9/400/200"
+            alt="Galleribild sex"
+            class="margin-bottom-m"
+          />
+          <div class="display-flex space-between margin-inline-m margin-bottom-m">
+            <span class="pill" data-type="theme-purple">KONSERT</span>
+            <span class="fs-fineprint clr-gray-400">3 juni</span>
+          </div>
+          <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">Jazzkväll på Vasateatern</h3>
+          <p class="margin-inline-m margin-bottom-m fs-fineprint clr-gray-400">Vasateatern, Göteborg</p>
+        </article>
+        </a>
+      </section>
+      
+      <section class="full-width bg-emerald-100">
+        <div class="usps">
+          <div class="usp">
+            <div class="usp-circle">
+              <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path
+            d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z">
+        </path>
+        <line x1="9" y1="5" x2="9" y2="19"></line>
+    </svg>
+            </div>
+            <article>
+              <h3 class="margin-bottom-s fs-small fw-600">Gratis & Prisvärt</h3>
+              <p class="fs-fineprint clr-gray-400">Hitta massor av evenemang som är gratis eller snälla mot plånboken.</p>
+            </article>
+          </div>
+          <div class="usp">
+            <div class="usp-circle">
+              <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+        <circle cx="9" cy="7" r="4"></circle>
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+    </svg>
+            </div>
+            <article>
+              <h3 class="margin-bottom-s fs-small fw-600">För alla åldrar</h3>
+              <p class="fs-fineprint clr-gray-400">Aktiviteter för både stora och små - hitta något som passar hela familjen.</p>
+            </article>
+          </div>
+          <div class="usp">
+            <div class="usp-circle">
+              <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+            </div>
+            <article>
+              <h3 class="margin-bottom-s fs-small fw-600">Nära dig</h3>
+              <p class="fs-fineprint clr-gray-400">Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="full-width content-grid">
+      <p>
+        Upptäck. Upplev. Minns. Hitta lokala evenemang du kommer älska Från
       konserter och marknader till workshops och familjeaktiviteter. Upptäck vad
       som händer nära dig. Utforska evenemang Se helgens tips Hitta rätt
       evenemang Sökord Kategori Alla kategorier Konsert Marknad Workshop Familj
@@ -191,11 +353,7 @@
       är gratis eller snälla mot plånboken. För alla åldrar Aktiviteter för både
       stora och små - hitta något som passar hela familjen. Nära dig Upptäck
       evenemang i ditt område och stöd lokala arrangörer.
-    </main>
-
-    <!-- Footer -->
-    <footer class="full-width content-grid">
-      <p>
+      
         Evently Evently samlar lokala evenemang så att du enkelt kan upptäcka,
         planera och dela upplevelser som berikar din vardag. Utforska Alla
         evenemang Kategorier Helgens tips Populära Om Evently Om oss För
