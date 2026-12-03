@@ -33,6 +33,13 @@
     --blue-100: oklch(92.8% 0.05 250);
     --blue-800: oklch(45% 0.20 260);
 
+    /* Light/Dark Theme*/
+    --bg-color: light-dark(var(--white), var(--gray-950));
+    --heading-color: light-dark(var(--gray-950), var(--white));
+    --text-color: light-dark(var(--gray-600), var(--white));
+    --icon-color: light-dark(var(--purple-800), var(--white));
+    --logo-color: light-dark(var(--gray-950), var(--white));
+
     /* Spacing */
     --spacing: 0.25rem;
     --spacing-s: calc(var(--spacing) * 2);
@@ -285,10 +292,40 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     margin-inline-start: auto;
 }
 
+.bg-color {
+    background-color: var(--bg-color);
+}
+
+.heading-color {
+    color: var(--heading-color);
+}
+
+.text-color {
+    color: var(--text-color);
+}
+
+.icon-color {
+    color: var(--icon-color);
+}
+
+.arrow-icon-color {
+    fill: var(--icon-color);
+}
+
+.logo-color {
+    color: var(--logo-color);
+}
+
 /* Composition */
 .display-flex-center {
     display: flex;
     align-items: center;
+}
+
+.display-inline-flex-center {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: nowrap;
 }
 
 .space-between {

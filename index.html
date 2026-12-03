@@ -14,13 +14,14 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
+  <body class="bg-color">
     <!-- Header -->
     <header class="content-grid margin-block-l">
       <div class="display-flex-center space-between">
         <div class="display-flex-center">
           <!-- logo icon -->
           <svg
+            class="logo-color"
             width="32"
             height="32"
             viewBox="0 0 24 24"
@@ -32,10 +33,10 @@
               d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z"
             />
           </svg>
-          <span class="fs-xlarge fw-600">Evently</span>
+          <span class="fs-xlarge fw-600 logo-color">Evently</span>
         </div>
         <nav class="navbar" aria-label="Huvudmeny">
-          <ul class="display-flex-center clr-gray-600 gap-xl">
+          <ul class="display-flex-center text-color gap-xl">
             <li class="navlist-item">
               <a href="#" aria-current="page">Hem</a>
             </li>
@@ -48,7 +49,7 @@
         <div class="search-container display-flex-center gap-l">
           <!-- spyglass icon -->
           <svg
-            class="clr-purple-800"
+            class="icon-color"
             width="20"
             height="20"
             viewBox="0 0 24 24"
@@ -67,7 +68,7 @@
         <div class="hamburger-menu-container display-flex-center gap-xl">
           <!-- spyglass icon -->
           <svg
-            class="clr-purple-800"
+            class="icon-color"
             width="20"
             height="20"
             viewBox="0 0 24 24"
@@ -83,7 +84,7 @@
           </svg>
           <!-- hamburger icon -->
           <svg
-            class="clr-purple-800"
+            class="icon-color"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -109,10 +110,10 @@
           <span class="pill margin-bottom-l" data-type="theme-purple"
             >UPPTÄCK. UPPLEV. MINNS.</span
           >
-          <h1 class="margin-bottom-l">
+          <h1 class="margin-bottom-l heading-color">
             Hitta lokala evenemang du kommer älska
           </h1>
-          <p class="hero-paragraph margin-bottom-l clr-gray-600 margin-right-xl">
+          <p class="hero-paragraph margin-bottom-l text-color margin-right-xl">
             Från konserter och marknader till workshops och familjeaktiviteter.
             Upptäck vad som händer nära dig.
           </p>
@@ -187,13 +188,12 @@
         </form>
       </section>
       <div class="display-flex-center">
-        <h2 class="fs-xlarge fw-600 margin-block-l">Populära evenemang</h2>
-        <a href="#" class="margin-left-auto fs-small"
+        <h2 class="fs-xlarge fw-600 margin-block-l heading-color" style="max-width: 50%">Populära evenemang</h2>
+        <a href="#" class="margin-left-auto fs-small icon-color display-inline-flex-center"
           >Se alla evenemang
           <!-- arrow icon -->
           <svg
-          
-            class="clr-purple-800"
+            class="arrow-icon-color"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="1 1 18 18"
             height="9px"
@@ -237,7 +237,7 @@
               <span class="pill" data-type="theme-purple">KONSERT</span>
               <span class="fs-fineprint clr-gray-400">24 maj</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Indie Night med Nova Sun
             </h3>
             <p
@@ -279,7 +279,7 @@
               <span class="pill" data-type="theme-green">MARKNAD</span>
               <span class="fs-fineprint clr-gray-400">25 maj</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Vårmarknad i Slottsskogen
             </h3>
             <p
@@ -321,7 +321,7 @@
               <span class="pill" data-type="theme-orange">WORKSHOP</span>
               <span class="fs-fineprint clr-gray-400">27 maj</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Keramikkurs för nybörjare
             </h3>
             <p
@@ -363,7 +363,7 @@
               <span class="pill" data-type="theme-pink">FAMILJ</span>
               <span class="fs-fineprint clr-gray-400">31 maj</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Göteborg Barnteater: Den lilla sjöjungfrun
             </h3>
             <p
@@ -405,7 +405,7 @@
               <span class="pill" data-type="theme-blue">SPORT</span>
               <span class="fs-fineprint clr-gray-400">1 juni</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Morgonlöpning & frukost
             </h3>
             <p
@@ -447,7 +447,7 @@
               <span class="pill" data-type="theme-purple">KONSERT</span>
               <span class="fs-fineprint clr-gray-400">3 juni</span>
             </div>
-            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600">
+            <h3 class="margin-inline-m margin-bottom-m fs-small fw-600 heading-color">
               Jazzkväll på Vasateatern
             </h3>
             <p
