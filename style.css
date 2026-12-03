@@ -452,13 +452,7 @@ h1 {
 
 .hero-paragraph,
 .button {
-    font-size: var(--fs-large);
-    @media (min-width: 768px) {
-        font-size: var(--fs-medium);
-    }
-    @media (min-width: 1024px) {
-        font-size: var(--fs-small);
-    }
+    font-size: clamp(var(--fs-small), calc(var(--fs) * 5 - 2vw), var(--fs-large));
 }
 
 /* Event finder */
@@ -581,25 +575,14 @@ button {
 
 .usp-text {
     color: var(--gray-400);
-    font-size: var(--fs-medium);
-
-    @media (min-width: 1024px) {
-        font-size: var(--fs-fineprint);
-    }
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
 }
 
 .usp-header {
-    margin-block-end: var(--spacing-l);
-    font-size: var(--fs-large);
+
     font-weight: 600;
-    @media (min-width: 768px) {
-        margin-block-end: var(--spacing-m);
-        font-size: var(--fs-medium);
-    }
-    @media (min-width: 1024px) {
-        font-size: var(--fs-fineprint);
-        margin-block-end: var(--fs-small);
-    }
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
+    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium));
 }
 
 /* Footer */
@@ -620,14 +603,8 @@ button {
 }
 
 .company-introduction {
-    font-size: var(--fs-medium);
     margin-block-end: var(--spacing-l);
-    @media (min-width: 768px) {
-        font-size: var(--fs-small);
-    }
-    @media (min-width: 1024px) {
-        font-size: var(--fs-fineprint);
-    }
+    font-size: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium))
 }
 
 .social-media-circle {
@@ -641,35 +618,17 @@ button {
 }
 
 .footer-menu-header {
-    font-size: calc(var(--fs) * 2);
-    margin-block-end: var(--spacing-m);
     color: var(--gray-50);
-
-    @media (min-width: 768px) {
-        font-size: var(--fs-medium);
-        gap: var(--spacing-m);
-    }
-    @media (min-width: 1024px) {
-        font-size: var(--fs-small);
-        margin-block-end: var(--spacing-s);
-    }
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
+    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium));
 }
 
 .footer-menu {
     display: flex;
     flex-direction: column;
     color: var(--gray-100);
-    font-size: var(--fs-medium);
-    gap: var(--spacing-l);
-
-    @media (min-width: 768px) {
-        font-size: var(--fs-small);
-        gap: var(--spacing-m);
-    }
-    @media (min-width: 1024px) {
-        font-size: var(--fs-fineprint);
-        gap: var(--spacing-s);
-    }
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
+    gap: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
 }
 
 .contact-container {
