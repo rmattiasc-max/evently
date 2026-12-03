@@ -575,14 +575,14 @@ button {
 
 .usp-text {
     color: var(--gray-400);
-    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 0.7vw, var(--fs-medium));
 }
 
 .usp-header {
 
     font-weight: 600;
-    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
-    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium));
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 0.7vw, var(--fs-medium));
+    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 0.7vw, var(--fs-medium));
 }
 
 /* Footer */
@@ -604,7 +604,7 @@ button {
 
 .company-introduction {
     margin-block-end: var(--spacing-l);
-    font-size: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium))
+    font-size: clamp(var(--fs-fineprint), var(--fs-large) - 0.7vw, var(--fs-medium))
 }
 
 .social-media-circle {
@@ -619,23 +619,23 @@ button {
 
 .footer-menu-header {
     color: var(--gray-50);
-    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
-    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 2vw, var(--fs-medium));
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 0.7vw, var(--fs-medium));
+    margin-block-end: clamp(var(--fs-fineprint), var(--fs-large) - 0.7vw, var(--fs-medium));
 }
 
 .footer-menu {
     display: flex;
     flex-direction: column;
     color: var(--gray-100);
-    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
-    gap: clamp(var(--fs-fineprint), var(--fs-xlarge) - 2vw, var(--fs-medium));
+    font-size: clamp(var(--fs-fineprint), var(--fs-xlarge) - 0.7vw, var(--fs-medium));
+    gap: clamp(var(--fs-fineprint), var(--fs-xlarge) - 0.7vw, var(--fs-medium));
 }
 
 .contact-container {
     width: calc(var(--spacing)* 40);
     
     @media(min-width: 768px) {
-        width: calc(var(--spacing)* 36);
+        width: calc(var(--spacing)* 38);
     }
     @media(min-width: 1024px) {
         width: calc(var(--spacing)* 30);
