@@ -428,13 +428,17 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 .hero-images {
     display: grid;
     gap: var(--spacing-s);
-    grid-template-columns: 3fr 2fr;
-    grid-template-areas: "one two" "one three";
     margin-block-end: var(--spacing-l);
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "one two three";
 
-    @media(max-width: 1023px) {
-        max-width: calc((100% - var(--spacing-s)) * 0.7);
-        justify-self: center;
+    @media(min-width: 768px) {
+        grid-template-columns: 5fr 3fr 4fr;
+        grid-template-areas: "one two three";
+    }
+    @media(min-width: 1024px) {
+        grid-template-columns: 3fr 2fr;
+        grid-template-areas: "one two" "one three";
     }
 }
 
