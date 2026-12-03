@@ -448,6 +448,42 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     color: var(--purple-800);
 }
 
+.hamburger {
+    cursor: pointer;
+}
+
+.hamburger-navbar {
+    display: none;
+    position: absolute;
+    z-index: 100;
+    top: calc(var(--spacing) * 16);
+    right: 0;
+    background-color: var(--bg-color);
+    width: calc(var(--spacing) * 36);
+}
+
+.hamburger-navbar.open {
+    display: block;
+
+    @media(min-width: 1024px) {
+        display: none;
+    }
+}
+
+.hamburger-navlist-item {
+    width: 100%;
+    text-align: center;
+}
+
+.hamburger-navlist-item > a {
+    display: block;
+    padding-block: var(--spacing-l);
+}
+
+.hamburger-navlist-item:hover {
+    background-color: var(--purple-200);
+}
+
 .search-icon,
 [aria-current="page"] {
     color: var(--purple-800);

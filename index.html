@@ -12,6 +12,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="hamburgerMenu.js" defer></script>
   </head>
 
   <body class="bg-color">
@@ -84,7 +85,7 @@
           </svg>
           <!-- hamburger icon -->
           <svg
-            class="icon-color"
+            class="icon-color hamburger"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -102,6 +103,19 @@
         </div>
       </div>
     </header>
+
+    <!-- Hamburger menu -->
+    <nav class="hamburger-navbar" aria-label="Huvudmeny">
+      <ul class="display-flex-center flex-column text-color">
+        <li class="navlist-item hamburger-navlist-item">
+          <a href="#" aria-current="page" class="display-block">Hem</a>
+        </li>
+        <li class="navlist-item hamburger-navlist-item"><a href="#">Evenemang</a></li>
+        <li class="navlist-item hamburger-navlist-item"><a href="#">Kategorier</a></li>
+        <li class="navlist-item hamburger-navlist-item"><a href="#">Om oss</a></li>
+        <li class="navlist-item hamburger-navlist-item"><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
 
     <!-- Main content -->
     <main class="content-grid">
